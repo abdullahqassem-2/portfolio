@@ -8,7 +8,7 @@ Building acquisition systems for Saudi e-commerce, service and high-ticket brand
 high-intent search capture, creative testing at volume, and bidding decisions tied
 to profit rather than platform-reported ROAS.
 
-**[View the portfolio →](https://qasem.media/)**
+**[View the portfolio →]([https://qasem.media/](https://abdullahqassem-2.github.io/portfolio/))**
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Start_a_project-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/201098982919)
 [![Email](https://img.shields.io/badge/Email-abdullahqassem521@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abdullahqassem521@gmail.com)
