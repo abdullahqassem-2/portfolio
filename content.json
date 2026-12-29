@@ -1,0 +1,1565 @@
+{
+ "settings": {
+  "name": "Abdullah Qasem",
+  "title": "Abdullah Qasem — Senior Performance Media Buyer",
+  "description": "Performance media buyer for Saudi e-commerce and service brands. 402,635 SAR in documented client revenue from 33,554 SAR of managed ad spend — a 12x blended return across Google Ads, Meta, TikTok and Snapchat.",
+  "ogDescription": "402,635 SAR in client revenue from 33,554 SAR of ad spend. 12x blended return across four documented case studies.",
+  "ogImage": "og-preview.jpg",
+  "siteUrl": "https://abdullahqassem-2.github.io/portfolio/",
+  "whatsapp": "201098982919",
+  "phone": "+201098982919",
+  "waProject": "Hi Abdullah, I would like to talk about starting a project.",
+  "waAudit": "Hi Abdullah, I would like to request a media audit for my ad account.",
+  "tracking": {
+   "gtm": "",
+   "ga4": "",
+   "meta": ""
+  },
+  "customCss": ""
+ },
+ "theme": {
+  "mode": "dark",
+  "colors": {
+   "ink": "#07070A",
+   "coal": "#0D0D11",
+   "paper": "#F2EDE6",
+   "body": "#C9C3BA",
+   "body2": "#B8B2A9",
+   "muted": "#8C867E",
+   "flare": "#FF4B26",
+   "gold": "#E9C46A",
+   "signal": "#3DD68C",
+   "azure": "#4A9DFF",
+   "onflare": "#FFFFFF"
+  },
+  "particles": [
+   "#0F52BA",
+   "#1E6FD9",
+   "#4FA3F7",
+   "#A8D8FF",
+   "#0B3D91"
+  ],
+  "fonts": {
+   "display": "Instrument Serif",
+   "body": "Space Grotesk",
+   "mono": "JetBrains Mono"
+  },
+  "radius": 1,
+  "buttons": "pill",
+  "scale": 100,
+  "effects": {
+   "curtain": true,
+   "particles": true,
+   "grain": true,
+   "spotlight": true,
+   "cursor": true,
+   "greyPortrait": true
+  }
+ },
+ "sections": [
+  {
+   "id": "index",
+   "nav": "Index",
+   "on": true
+  },
+  {
+   "id": "marquee",
+   "nav": "",
+   "on": true
+  },
+  {
+   "id": "track",
+   "nav": "Track",
+   "on": true
+  },
+  {
+   "id": "reel",
+   "nav": "Reel",
+   "on": true
+  },
+  {
+   "id": "inhouse",
+   "nav": "In-House",
+   "on": true
+  },
+  {
+   "id": "channels",
+   "nav": "Channels",
+   "on": true
+  },
+  {
+   "id": "stack",
+   "nav": "Stack",
+   "on": true
+  },
+  {
+   "id": "method",
+   "nav": "Method",
+   "on": true
+  },
+  {
+   "id": "proof",
+   "nav": "Proof",
+   "on": true
+  },
+  {
+   "id": "contact",
+   "nav": "",
+   "on": true
+  }
+ ],
+ "header": {
+  "logo": "assets/img/brand/logo-header.webp",
+  "tag": "Performance\nMedia Buyer",
+  "cta": "Start a Project",
+  "curtainTitle": "Abdullah *Qasem*",
+  "curtainSub": "Performance Media Buyer · Est. 2024"
+ },
+ "hero": {
+  "kicker": "Senior Performance Media Buyer",
+  "title": "Turning ad spend\ninto *predictable*\n*profit*.",
+  "lead": "I build acquisition systems for Saudi e-commerce and service brands — high-intent search capture, creative testing at volume, and bidding decisions tied to profit rather than platform-reported ROAS.",
+  "btn1": "View the Reel",
+  "btn2": "Request an Audit",
+  "stats": [
+   {
+    "v": "402,635",
+    "l": "SAR client revenue generated",
+    "c": ""
+   },
+   {
+    "v": "33,554",
+    "l": "SAR ad spend managed",
+    "c": "signal"
+   },
+   {
+    "v": "12.0×",
+    "l": "Blended return",
+    "c": "gold"
+   }
+  ],
+  "portrait": "assets/img/brand/portrait.webp",
+  "cardLabel": "Documented results",
+  "cardValue": "12.0×",
+  "mini": [
+   {
+    "l": "Best ROAS",
+    "v": "154.8×",
+    "c": "signal"
+   },
+   {
+    "l": "Low CPA",
+    "v": "7.5 SAR",
+    "c": ""
+   },
+   {
+    "l": "Cases",
+    "v": "4",
+    "c": ""
+   }
+  ]
+ },
+ "marquee": {
+  "items": [
+   {
+    "ico": "meta",
+    "n": "Meta Ads"
+   },
+   {
+    "ico": "google",
+    "n": "Google Ads"
+   },
+   {
+    "ico": "tiktok",
+    "n": "TikTok Ads"
+   },
+   {
+    "ico": "snapchat",
+    "n": "Snapchat Ads"
+   },
+   {
+    "ico": "youtube",
+    "n": "YouTube"
+   },
+   {
+    "ico": "instagram",
+    "n": "Instagram"
+   },
+   {
+    "ico": "pinterest",
+    "n": "Pinterest"
+   },
+   {
+    "ico": "reddit",
+    "n": "Reddit"
+   },
+   {
+    "ico": "x",
+    "n": "X / Twitter"
+   },
+   {
+    "ico": "shopify",
+    "n": "Shopify"
+   },
+   {
+    "ico": "whatsapp",
+    "n": "WhatsApp"
+   }
+  ]
+ },
+ "track": {
+  "kicker": "Track record",
+  "title": "From media buying to *technical lead* — the roles behind the numbers.",
+  "jobs": [
+   {
+    "on": true,
+    "role": "Technical Lead",
+    "tag": "Most recent",
+    "company": "Gheen Agency",
+    "period": "March 2026 — July 2026",
+    "logo": "assets/img/jobs/gheen.webp",
+    "points": [
+     "Led the technical team in planning, developing, and delivering client websites and digital solutions.",
+     "Managed project timelines, task assignments, and code reviews to ensure high-quality delivery.",
+     "Designed scalable web architectures and established development best practices.",
+     "Collaborated with designers, marketers, and stakeholders to translate business requirements into technical solutions.",
+     "Optimized website performance, SEO, security, and user experience across multiple client projects.",
+     "Implemented CI/CD workflows, Git version control, and development standards.",
+     "Mentored junior developers and provided technical guidance during project execution.",
+     "Researched and integrated new technologies to improve development efficiency and product quality."
+    ]
+   },
+   {
+    "on": true,
+    "role": "Senior Media Buyer",
+    "tag": "Part-Time",
+    "company": "Richline Agency",
+    "period": "November 2025 — February 2026",
+    "logo": "assets/img/jobs/richline.webp",
+    "points": [
+     "Planned, launched, and optimized high-budget advertising campaigns across Meta Ads, Google Ads, and TikTok Ads.",
+     "Developed full-funnel media buying strategies focused on lead generation, e-commerce, and brand awareness.",
+     "Managed advertising budgets while maximizing ROAS and minimizing CPA.",
+     "Conducted audience research, A/B testing, and creative performance analysis.",
+     "Collaborated with designers and content teams to produce high-converting ad creatives.",
+     "Built marketing reports and dashboards to present campaign performance and actionable insights.",
+     "Implemented conversion tracking using Meta Pixel, Google Tag Manager, and Google Analytics 4.",
+     "Mentored junior media buyers and contributed to campaign strategy discussions."
+    ]
+   },
+   {
+    "on": true,
+    "role": "Media Buyer Specialist",
+    "tag": "Full-Time",
+    "company": "Moharb Agency · Mansoura",
+    "period": "August 2025 — January 2026",
+    "logo": "assets/img/jobs/moharb.webp",
+    "points": [
+     "Created and managed paid advertising campaigns across Meta and Google platforms.",
+     "Performed audience segmentation and keyword research to improve campaign targeting.",
+     "Optimized campaigns through continuous testing of creatives, copy, bidding strategies, and landing pages.",
+     "Monitored campaign KPIs including CTR, CPC, CPM, CPA, ROAS, and conversion rates.",
+     "Prepared weekly and monthly performance reports with optimization recommendations.",
+     "Worked closely with graphic designers and copywriters to improve advertising performance.",
+     "Managed advertising budgets efficiently while ensuring campaign profitability.",
+     "Tracked conversions and implemented analytics tools for accurate campaign measurement."
+    ]
+   },
+   {
+    "on": true,
+    "role": "Media Buyer Specialist",
+    "tag": "Full-Time",
+    "company": "Daad Agency · Mansoura",
+    "period": "January 2025 — August 2025",
+    "logo": "assets/img/jobs/daad.webp",
+    "points": [
+     "Executed digital advertising campaigns for clients across multiple industries.",
+     "Managed Meta Ads Manager and Google Ads accounts from campaign setup to optimization.",
+     "Conducted competitor analysis and market research to identify growth opportunities.",
+     "Designed and optimized conversion-focused campaign structures and audience strategies.",
+     "Implemented Meta Pixel, Google Analytics 4, and Google Tag Manager for accurate performance tracking.",
+     "Collaborated with creative teams to develop compelling ad creatives and messaging.",
+     "Analyzed campaign data and prepared detailed client performance reports.",
+     "Improved campaign efficiency through ongoing testing, optimization, and budget management."
+    ]
+   }
+  ]
+ },
+ "reel": {
+  "kicker": "Selected work",
+  "title": "The *reel*.",
+  "hint": "Drag · swipe · arrows"
+ },
+ "cases": [
+  {
+   "on": true,
+   "id": "noqta",
+   "client": "Reflection Point",
+   "sector": "Local services · Relaxation centre",
+   "sectorShort": "Local services",
+   "channels": [
+    "googleads"
+   ],
+   "period": "6 months",
+   "tagline": "How 4,000 SAR of ad spend became 135,250 SAR in booked revenue.",
+   "accent": "flare",
+   "kpis": [
+    {
+     "v": "33×",
+     "l": "Return on ad spend",
+     "c": "signal"
+    },
+    {
+     "v": "135,250",
+     "l": "SAR revenue",
+     "c": ""
+    },
+    {
+     "v": "4,092",
+     "l": "SAR ad spend",
+     "c": ""
+    },
+    {
+     "v": "7.5",
+     "l": "SAR cost per customer",
+     "c": "gold"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "h": "The usual trap",
+     "body": "Most marketers chase whichever platform is trending — Snapchat, TikTok, Instagram — largely because that is where everyone else is. We did the same at first, and on the surface it worked: strong reach, healthy impression volume. But at the point of sale the picture fell apart. The people coming through were browsing rather than buying, curious rather than committed. Every conversation took too long, close rates stayed low, and the sales team spent its energy on leads that were never going to convert. So we made a deliberate call — switch off every social platform and put the entire budget behind Google Ads."
+    },
+    {
+     "t": "list",
+     "h": "Strategy: reach the customer who has already decided",
+     "lead": "Rather than interrupting someone mid-scroll, we went after the person who had already opened Google and typed \"professional massage for men\" or \"nearest relaxation centre\". That person needs no convincing that the service is worth having. They are already uncomfortable and looking to book.",
+     "items": [
+      {
+       "b": "Campaign types",
+       "p": "Everything went into call-only ads, Maps placements and local performance campaigns."
+      },
+      {
+       "b": "Copy in the local voice",
+       "p": "Headlines written to land immediately with a Saudi audience — \"because you deserve real rest\"."
+      },
+      {
+       "b": "A shorter path",
+       "p": "One tap and the customer is either on the phone or standing at the door."
+      }
+     ]
+    },
+    {
+     "t": "stats",
+     "h": "What it returned",
+     "lead": "On a total budget of just 4,092.33 SAR across six months:",
+     "rows": [
+      {
+       "l": "Ad impressions",
+       "v": "660,000+"
+      },
+      {
+       "l": "Direct phone calls",
+       "v": "602"
+      },
+      {
+       "l": "Local actions (directions and interactions)",
+       "v": "18,400"
+      },
+      {
+       "l": "Call close rate",
+       "v": "90%",
+       "c": "signal"
+      },
+      {
+       "l": "Paid bookings",
+       "v": "541",
+       "c": "signal"
+      },
+      {
+       "l": "Total revenue generated",
+       "v": "135,250 SAR",
+       "c": "gold"
+      }
+     ],
+     "note": "Calculated conservatively, on the centre’s lowest package at 250 SAR per session."
+    },
+    {
+     "t": "shots",
+     "h": "Performance evidence from inside the ad account",
+     "caps": [
+      {
+       "c": "Google Ads account — impressions, calls and local actions",
+       "src": "assets/img/cases/reflection-point-1.webp"
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "h": "What this taught us",
+     "lead": "",
+     "items": [
+      {
+       "b": "It is not about being everywhere",
+       "p": "Concentrate budget and attention on the platform where your customer is actively looking for you, card already in hand."
+      },
+      {
+       "b": "Shorten the path",
+       "p": "Call-only and Maps campaigns collapse the distance between seeing an ad and making a booking."
+      },
+      {
+       "b": "High ROAS needs both halves",
+       "p": "Sharp targeting brings the right person in. A sales team closing at 90% is what turns that into revenue."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": true,
+   "id": "beauty-select",
+   "client": "Beauty Select",
+   "sector": "E-commerce · Cosmetics",
+   "sectorShort": "E-commerce",
+   "channels": [
+    "snapchat"
+   ],
+   "period": "1 month",
+   "tagline": "Tripling a cosmetics store’s revenue in a single month, with no additional input from the client.",
+   "accent": "gold",
+   "kpis": [
+    {
+     "v": "+271%",
+     "l": "Order growth",
+     "c": "signal"
+    },
+    {
+     "v": "3.7×",
+     "l": "Revenue multiple",
+     "c": ""
+    },
+    {
+     "v": "2×",
+     "l": "Return on ad spend",
+     "c": "gold"
+    },
+    {
+     "v": "78",
+     "l": "Orders per month",
+     "c": ""
+    }
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "h": "Where we started",
+     "body": "The client runs a cosmetics store built around a single hero product priced at 30 SAR. Through January no campaigns were running at all — every sale came from organic traffic and residual brand awareness. The month closed at 21 orders and 2,530.62 SAR in revenue."
+    },
+    {
+     "t": "ba",
+     "h": "The shift in the numbers",
+     "beforeLabel": "January — no campaigns",
+     "before": [
+      {
+       "l": "Orders",
+       "v": "21"
+      },
+      {
+       "l": "Gross revenue",
+       "v": "2,530.62 SAR"
+      },
+      {
+       "l": "Net revenue",
+       "v": "885.28 SAR"
+      }
+     ],
+     "afterLabel": "April — one month of campaigns",
+     "after": [
+      {
+       "l": "Orders",
+       "v": "78"
+      },
+      {
+       "l": "Gross revenue",
+       "v": "9,384.17 SAR"
+      },
+      {
+       "l": "Net revenue",
+       "v": "3,860.90 SAR"
+      }
+     ]
+    },
+    {
+     "t": "shots",
+     "h": "Side by side from the Salla dashboard",
+     "caps": [
+      {
+       "c": "Salla dashboard — order and revenue view",
+       "src": "assets/img/cases/beauty-select-1.webp"
+      },
+      {
+       "c": "Campaign performance after the rebuild",
+       "src": "assets/img/cases/beauty-select-2.webp"
+      },
+      {
+       "c": "Month-on-month order comparison",
+       "src": "assets/img/cases/beauty-select-3.webp"
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "h": "The recovery plan",
+     "lead": "A full rebuild of the Snapchat media buying setup, alongside a change to how the product was sold, so the store could actually carry the cost of advertising.",
+     "items": [
+      {
+       "b": "Fixed the currency",
+       "p": "The account was running in USD. Moving it to SAR made conversion tracking accurate and auction competition sane."
+      },
+      {
+       "b": "Worked through the bidding",
+       "p": "Auto Bid and Max Bid both underperformed. Sustained testing showed Target Cost was the strategy the algorithm responded to, and it brought cost per result under control."
+      },
+      {
+       "b": "Raised average order value",
+       "p": "A 30 SAR product cannot carry its own acquisition cost. We built bundles and structured offers to lift basket size."
+      },
+      {
+       "b": "Sharper audiences",
+       "p": "Lookalikes built on people who had already engaged and purchased, reaching the highest-quality buyers at the lowest cost."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "h": "Worth noting",
+     "body": "All of this came from media buying and marketing work alone. No additional resource, budget increase or intervention was required from the client."
+    },
+    {
+     "t": "list",
+     "h": "What this taught us",
+     "lead": "",
+     "items": [
+      {
+       "b": "Bidding is not luck",
+       "p": "Work through every mode — Auto, Max, Target — until you find the one the platform’s algorithm responds to in your market."
+      },
+      {
+       "b": "Low-priced products need bundling",
+       "p": "Do not sell a 30 SAR item on its own. Lift average order value and return on ad spend follows."
+      },
+      {
+       "b": "Snapchat still performs",
+       "p": "Get the currency, the bid strategy and the lookalike audiences right and the platform delivers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": true,
+   "id": "luxury",
+   "client": "Luxury",
+   "sector": "Premium fragrance",
+   "sectorShort": "Premium retail",
+   "channels": [
+    "meta",
+    "tiktok"
+   ],
+   "period": "Multi-channel",
+   "tagline": "99,101 SAR in revenue for a premium fragrance brand in Saudi Arabia.",
+   "accent": "azure",
+   "kpis": [
+    {
+     "v": "4.33×",
+     "l": "Blended return",
+     "c": "signal"
+    },
+    {
+     "v": "99,101",
+     "l": "SAR revenue",
+     "c": ""
+    },
+    {
+     "v": "22,895",
+     "l": "SAR ad spend",
+     "c": ""
+    },
+    {
+     "v": "2",
+     "l": "Channels running",
+     "c": ""
+    }
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "h": "The challenge",
+     "body": "Luxury is not a mass-market brand. It sells to buyers shopping on quality and craft, and the difficulty with premium products is always the same: reach exactly the right person, then make the price feel justified enough that they pay it without hesitation. We approached it through a deliberate budget split across Meta and TikTok, each doing a different job."
+    },
+    {
+     "t": "split",
+     "h": "Performance by channel",
+     "cards": [
+      {
+       "ico": "meta",
+       "name": "Meta Ads",
+       "sub": "Instagram and Facebook — precision targeting and persuasion",
+       "roas": "4.8×",
+       "rows": [
+        {
+         "l": "Ad spend",
+         "v": "6,142.50 SAR"
+        },
+        {
+         "l": "Revenue",
+         "v": "29,658.75 SAR"
+        }
+       ]
+      },
+      {
+       "ico": "tiktok",
+       "name": "TikTok Ads",
+       "sub": "Rapid reach, with desire built through native creative",
+       "roas": "4.1×",
+       "rows": [
+        {
+         "l": "Ad spend",
+         "v": "16,752.19 SAR"
+        },
+        {
+         "l": "Revenue",
+         "v": "69,442.28 SAR"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "stats",
+     "h": "Combined result",
+     "lead": "Bringing both channels together for the full picture:",
+     "rows": [
+      {
+       "l": "Total ad spend",
+       "v": "22,894.69 SAR"
+      },
+      {
+       "l": "Total revenue",
+       "v": "99,101.03 SAR",
+       "c": "gold"
+      },
+      {
+       "l": "Blended return",
+       "v": "4.33×",
+       "c": "signal"
+      }
+     ],
+     "note": "Roughly 23,000 SAR of spend returned 99,000 SAR in cash to the store."
+    },
+    {
+     "t": "shots",
+     "h": "Screenshots from the ad accounts",
+     "caps": [
+      {
+       "c": "Meta campaign performance",
+       "src": "assets/img/cases/luxury-1.webp"
+      },
+      {
+       "c": "TikTok campaign performance",
+       "src": "assets/img/cases/luxury-2.webp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": true,
+   "id": "khadija",
+   "client": "Khadija",
+   "sector": "High-ticket events and courses",
+   "sectorShort": "High-ticket",
+   "channels": [
+    "meta"
+   ],
+   "period": "Two campaigns + event",
+   "tagline": "Under 1,900 SAR of ad spend into 158,900 SAR in sales — and a database worth more than the campaign.",
+   "accent": "signal",
+   "kpis": [
+    {
+     "v": "154.8×",
+     "l": "Event campaign ROAS",
+     "c": "signal"
+    },
+    {
+     "v": "158,900",
+     "l": "SAR revenue",
+     "c": ""
+    },
+    {
+     "v": "1,874",
+     "l": "SAR ad spend",
+     "c": ""
+    },
+    {
+     "v": "3.50",
+     "l": "SAR lowest cost per message",
+     "c": "gold"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "h": "Context",
+     "body": "Selling 3,500 SAR event tickets and 1,350 SAR specialist courses calls for a media plan built on trust and direct conversation rather than volume. The goal was never simply to move tickets and seats. It was to build marketing assets and an engaged audience the business could keep selling to long after the event closed."
+    },
+    {
+     "t": "list",
+     "h": "Strategy and execution",
+     "lead": "",
+     "items": [
+      {
+       "b": "Pre-launch warming",
+       "p": "Message campaigns started 25 days ahead of the event. That gave us time to reach the right segment precisely, build anticipation, and open personal conversations with VIP ticket buyers before tickets were even on sale."
+      },
+      {
+       "b": "An exceptional conversation cost",
+       "p": "Cost per conversation on the event campaign came in at 6.23 SAR, which put a high volume of genuinely qualified conversations in front of the sales team."
+      },
+      {
+       "b": "Direct message campaigns for the course",
+       "p": "Meta Sales and Message campaigns made it straightforward to explain the offer and answer questions directly. Cost per message was 4.60 SAR on the first flight and 3.50 SAR on the second."
+      }
+     ]
+    },
+    {
+     "t": "split",
+     "h": "Results from the ad account",
+     "cards": [
+      {
+       "ico": "meta",
+       "name": "Event ticket sales",
+       "sub": "40 tickets at 3,500 SAR each",
+       "roas": "154.8×",
+       "rows": [
+        {
+         "l": "Budget spent",
+         "v": "903.83 SAR"
+        },
+        {
+         "l": "Total revenue",
+         "v": "140,000 SAR"
+        }
+       ]
+      },
+      {
+       "ico": "meta",
+       "name": "Course sales",
+       "sub": "14 customers at 1,350 SAR each",
+       "roas": "19.4×",
+       "rows": [
+        {
+         "l": "Budget spent",
+         "v": "970.58 SAR"
+        },
+        {
+         "l": "Total revenue",
+         "v": "18,900 SAR"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "shots",
+     "h": "Evidence from Ads Manager",
+     "caps": [
+      {
+       "c": "Meta Ads Manager — campaign results and cost per conversation",
+       "src": "assets/img/cases/khadija-1.webp"
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "h": "The value beyond ROAS",
+     "lead": "Setting aside the 158,900 SAR in direct sales:",
+     "items": [
+      {
+       "b": "A high-value database",
+       "p": "The campaigns generated hundreds of direct conversations with a tightly qualified, highly relevant audience."
+      },
+      {
+       "b": "Re-conversion and cross-selling",
+       "p": "Everyone who did not buy immediately remained reachable. The sales team used that open channel to sell other products and services, lifting customer lifetime value at no additional advertising cost."
+      },
+      {
+       "b": "A fully satisfied client",
+       "p": "A blended return above 84× across both campaigns and the event combined."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "inhouse": {
+  "kicker": "In-house",
+  "badge": "Leadership · Gheen Agency",
+  "title": "Promoted into a department that was *losing its clients*.",
+  "lead": "After being promoted from Media Buyer to Technical Head, I inherited a technical department with months of unresolved complaints behind it — late delivery, inconsistent quality, and clients who had stopped paying their monthly instalments despite holding annual contracts. What follows is how it was turned around.",
+  "mandateLabel": "The mandate",
+  "mandate": [
+   "Improve service quality",
+   "Rebuild client trust",
+   "Increase team accountability",
+   "Optimise internal operations",
+   "Deliver sustainable change on limited resources"
+  ],
+  "beforeLabel": "What I inherited",
+  "before": [
+   "Recurring complaints about delayed project delivery",
+   "Poor design quality and inconsistent development standards",
+   "No sense of ownership inside the technical team",
+   "Low engagement and weak accountability",
+   "A fully remote team, where conventional supervision did not work",
+   "Falling retention, with instalments going unpaid"
+  ],
+  "afterLabel": "What was delivered",
+  "after": [
+   "Marked increase in client satisfaction",
+   "Visible lift in design and development quality",
+   "Faster, more predictable project delivery",
+   "Clear accountability across every project",
+   "Improved retention — clients resumed monthly payments",
+   "More efficient collaboration between clients and the team"
+  ],
+  "phasesTitle": "How it was done",
+  "phasesNote": "Six phases",
+  "phases": [
+   {
+    "t": "Root cause analysis",
+    "p": "Rather than assume, I audited the department objectively before changing anything.",
+    "items": [
+     "Daily operational follow-ups",
+     "Project audits",
+     "Performance evaluations",
+     "Quality reviews",
+     "Delivery timeline analysis",
+     "Individual team assessments"
+    ],
+    "pull": "The finding was uncomfortable but clear: the problem was never workload. It was accountability. A handful of people were creating bottlenecks that reached every project in the department."
+   },
+   {
+    "t": "Team restructuring",
+    "p": "Nobody was removed on a first impression. Every underperformer went through a structured improvement process first — clear expectations, continuous coaching, formal warnings, and a real chance to correct course.",
+    "items": [
+     "Replaced five underperforming team members",
+     "Recruited professionals with stronger commitment",
+     "Redistributed work against individual strengths",
+     "Assigned explicit ownership to every project"
+    ],
+    "pull": "Only after performance stayed below standard did I make the call to restructure."
+   },
+   {
+    "t": "Leading a remote team",
+    "p": "The team was fully remote, so supervising hours was pointless. I moved the whole department onto managing outcomes instead.",
+    "items": [
+     "Clear task assignments",
+     "Defined project milestones",
+     "Daily progress tracking",
+     "Regular one-to-ones",
+     "Quality control before client delivery",
+     "Continuous feedback sessions",
+     "Transparent communication channels"
+    ],
+    "pull": "The shift was from completing tasks to owning whether the project actually succeeded."
+   },
+   {
+    "t": "Rebuilding client trust",
+    "p": "Internal fixes were not going to be enough on their own. I met the affected clients personally.",
+    "items": [
+     "Listened to concerns without deflecting",
+     "Took full responsibility for the experience",
+     "Presented realistic, specific action plans",
+     "Set delivery expectations we could hold",
+     "Kept communication proactive throughout"
+    ],
+    "pull": "Transparency did more for client confidence than any recovery discount would have."
+   },
+   {
+    "t": "Strengthening the brand",
+    "p": "Operational recovery needed to be visible from the outside as well as felt from the inside.",
+    "items": [
+     "Developed a refreshed brand identity",
+     "Created internal branding assets",
+     "Updated the social media presence",
+     "Standardised creative direction across projects"
+    ],
+    "pull": "A more professional face for both existing clients and the ones we were still trying to win."
+   },
+   {
+    "t": "Holding two roles at once",
+    "p": "Throughout the turnaround I remained the company's only media buyer, running live campaigns alongside the department.",
+    "items": [
+     "Technical leadership",
+     "Team management",
+     "Client communication",
+     "Project delivery",
+     "Paid media campaign management"
+    ],
+    "pull": "Carrying both sharpened prioritisation more than any single role would have."
+   }
+  ],
+  "quote": "The difference compared to the previous months is *remarkable*.",
+  "quoteBy": "Heard repeatedly from returning clients — the clearest signal the turnaround had landed",
+  "designsTitle": "Creative direction",
+  "designsNote": "35 campaign designs · 6 sets · standardised in-house",
+  "designs": [
+   {
+    "src": "assets/img/designs/01.webp",
+    "g": "Campaign 1"
+   },
+   {
+    "src": "assets/img/designs/02.webp",
+    "g": "Campaign 1"
+   },
+   {
+    "src": "assets/img/designs/03.webp",
+    "g": "Campaign 1"
+   },
+   {
+    "src": "assets/img/designs/04.webp",
+    "g": "Campaign 1"
+   },
+   {
+    "src": "assets/img/designs/05.webp",
+    "g": "Campaign 1"
+   },
+   {
+    "src": "assets/img/designs/06.webp",
+    "g": "Campaign 1"
+   },
+   {
+    "src": "assets/img/designs/07.webp",
+    "g": "Campaign 2"
+   },
+   {
+    "src": "assets/img/designs/08.webp",
+    "g": "Campaign 2"
+   },
+   {
+    "src": "assets/img/designs/09.webp",
+    "g": "Campaign 2"
+   },
+   {
+    "src": "assets/img/designs/10.webp",
+    "g": "Campaign 2"
+   },
+   {
+    "src": "assets/img/designs/11.webp",
+    "g": "Campaign 2"
+   },
+   {
+    "src": "assets/img/designs/12.webp",
+    "g": "Campaign 2"
+   },
+   {
+    "src": "assets/img/designs/13.webp",
+    "g": "Campaign 3"
+   },
+   {
+    "src": "assets/img/designs/14.webp",
+    "g": "Campaign 3"
+   },
+   {
+    "src": "assets/img/designs/15.webp",
+    "g": "Campaign 3"
+   },
+   {
+    "src": "assets/img/designs/16.webp",
+    "g": "Campaign 3"
+   },
+   {
+    "src": "assets/img/designs/17.webp",
+    "g": "Campaign 3"
+   },
+   {
+    "src": "assets/img/designs/18.webp",
+    "g": "Campaign 3"
+   },
+   {
+    "src": "assets/img/designs/19.webp",
+    "g": "Campaign 4"
+   },
+   {
+    "src": "assets/img/designs/20.webp",
+    "g": "Campaign 4"
+   },
+   {
+    "src": "assets/img/designs/21.webp",
+    "g": "Campaign 4"
+   },
+   {
+    "src": "assets/img/designs/22.webp",
+    "g": "Campaign 4"
+   },
+   {
+    "src": "assets/img/designs/23.webp",
+    "g": "Campaign 4"
+   },
+   {
+    "src": "assets/img/designs/24.webp",
+    "g": "Campaign 5"
+   },
+   {
+    "src": "assets/img/designs/25.webp",
+    "g": "Campaign 5"
+   },
+   {
+    "src": "assets/img/designs/26.webp",
+    "g": "Campaign 5"
+   },
+   {
+    "src": "assets/img/designs/27.webp",
+    "g": "Campaign 5"
+   },
+   {
+    "src": "assets/img/designs/28.webp",
+    "g": "Campaign 5"
+   },
+   {
+    "src": "assets/img/designs/29.webp",
+    "g": "Campaign 6"
+   },
+   {
+    "src": "assets/img/designs/30.webp",
+    "g": "Campaign 6"
+   },
+   {
+    "src": "assets/img/designs/31.webp",
+    "g": "Campaign 6"
+   },
+   {
+    "src": "assets/img/designs/32.webp",
+    "g": "Campaign 6"
+   },
+   {
+    "src": "assets/img/designs/33.webp",
+    "g": "Campaign 6"
+   },
+   {
+    "src": "assets/img/designs/34.webp",
+    "g": "Campaign 6"
+   },
+   {
+    "src": "assets/img/designs/35.webp",
+    "g": "Campaign 6"
+   }
+  ],
+  "sitesTitle": "Shipped in-house",
+  "sitesNote": "Directed end to end · live",
+  "sites": [
+   {
+    "on": true,
+    "name": "Ghain Digital Agency",
+    "url": "https://gheenagency.github.io/GheenUI/",
+    "text": "The agency's own site. Arabic-first RTL, bilingual, covering SEO, paid media, brand identity and Salla and Zid store development."
+   },
+   {
+    "on": true,
+    "name": "Tryaq Altiqnia",
+    "url": "https://gheenagency.github.io/TryaQ-UI/",
+    "text": "Client-facing site for a Saudi marketing firm — SEO, campaign management, social, CRO, design and ATO tracking, with measurable reporting throughout."
+   }
+  ],
+  "lessonLabel": "What it taught me",
+  "lesson": "Technical expertise on its own does not make a leader. Communicating clearly, building trust, resolving conflict, motivating people and managing expectations mattered more to the outcome than any technical decision I made. Leading remotely taught me that people do their best work when they understand what is expected, feel accountable for the result, and trust the person leading them. Soft skills are not a complement to leadership — they are the foundation of it."
+ },
+ "channels": {
+  "kicker": "Channels",
+  "title": "Every major buying surface, *operated in anger*.",
+  "list": [
+   {
+    "ico": "meta",
+    "tab": "Meta Ads",
+    "sub": "Facebook · Instagram",
+    "name": "Meta Ads Manager",
+    "lead": "Advantage+ Shopping, dynamic creative testing, and message campaigns for high-ticket offers.",
+    "points": [
+     "Batch creative hook testing, 10 to 15 hooks per week",
+     "Message campaigns that open direct conversations at 3.50 SAR each",
+     "Pre-launch audience warming ahead of drops and events"
+    ],
+    "stats": [
+     {
+      "v": "8,017 SAR",
+      "l": "Spend"
+     },
+     {
+      "v": "23.5×",
+      "l": "Blended ROAS"
+     },
+     {
+      "v": "2",
+      "l": "Case studies"
+     }
+    ]
+   },
+   {
+    "ico": "google",
+    "tab": "Google & PMax",
+    "sub": "Search · PMax · YouTube",
+    "name": "Google Ads & Performance Max",
+    "lead": "High-intent search capture, call-only campaigns and local performance for service businesses.",
+    "points": [
+     "Call-only ads that put the customer on the phone in one tap",
+     "Maps and local performance campaigns for physical locations",
+     "Search intent targeting instead of interruption"
+    ],
+    "stats": [
+     {
+      "v": "4,092 SAR",
+      "l": "Spend"
+     },
+     {
+      "v": "33×",
+      "l": "Blended ROAS"
+     },
+     {
+      "v": "1",
+      "l": "Case study"
+     }
+    ]
+   },
+   {
+    "ico": "tiktok",
+    "tab": "TikTok Ads",
+    "sub": "Spark Ads · Shop",
+    "name": "TikTok Ads Manager",
+    "lead": "Native creative that builds desire fast, tuned against the three-second drop-off curve.",
+    "points": [
+     "Creator-led Spark Ads run at scale",
+     "Hook tuning against retention curves, not vanity reach",
+     "Catalog sync for premium retail"
+    ],
+    "stats": [
+     {
+      "v": "16,752 SAR",
+      "l": "Spend"
+     },
+     {
+      "v": "4.1×",
+      "l": "Blended ROAS"
+     },
+     {
+      "v": "1",
+      "l": "Case study"
+     }
+    ]
+   },
+   {
+    "ico": "snapchat",
+    "tab": "Snapchat Ads",
+    "sub": "Saudi e-commerce",
+    "name": "Snapchat Ads",
+    "lead": "A channel most buyers write off. Set the currency, the bid strategy and the audiences correctly and it still delivers in the Saudi market.",
+    "points": [
+     "Target Cost bidding, chosen over Auto and Max Bid after sustained testing",
+     "Accounts run in SAR so tracking and auction competition stay accurate",
+     "Lookalikes built on purchasers rather than page engagers"
+    ],
+    "stats": [
+     {
+      "v": "4,692 SAR",
+      "l": "Spend"
+     },
+     {
+      "v": "2.0×",
+      "l": "Blended ROAS"
+     },
+     {
+      "v": "+271%",
+      "l": "Order growth"
+     }
+    ]
+   }
+  ]
+ },
+ "stack": {
+  "kicker": "Stack",
+  "title": "The platforms, the *craft*, and the tooling behind it.",
+  "commerce": [
+   {
+    "n": "WordPress",
+    "ico": "wordpress"
+   },
+   {
+    "n": "Shopify",
+    "ico": "shopify"
+   },
+   {
+    "n": "Salla",
+    "ico": "salla"
+   },
+   {
+    "n": "Zid",
+    "img": "assets/img/brand/zid.webp"
+   },
+   {
+    "n": "Custom-coded",
+    "k": "</>",
+    "col": "flare"
+   }
+  ],
+  "ads": [
+   {
+    "n": "Meta Ads",
+    "ico": "meta"
+   },
+   {
+    "n": "Google Ads",
+    "ico": "googleads"
+   },
+   {
+    "n": "Snapchat Ads",
+    "ico": "snapchat"
+   },
+   {
+    "n": "TikTok Ads",
+    "ico": "tiktok"
+   },
+   {
+    "n": "LinkedIn Ads",
+    "ico": "linkedin"
+   },
+   {
+    "n": "X (Twitter) Ads",
+    "ico": "x"
+   },
+   {
+    "n": "Email Marketing",
+    "ico": "gmail"
+   },
+   {
+    "n": "WhatsApp Campaigns",
+    "ico": "whatsapp"
+   }
+  ],
+  "expertise": [
+   "Performance Media Buying",
+   "E-commerce Growth",
+   "Paid Social Strategy",
+   "Google Ads Strategy",
+   "Competitor Analysis",
+   "Reporting & Dashboards",
+   "Team Leadership & Training",
+   "Full-Funnel Campaign Planning",
+   "Tracking & Analytics",
+   "Conversion Tracking Setup",
+   "Creative Direction"
+  ],
+  "services": [
+   "Paid Ads Management",
+   "Media Planning",
+   "Campaign Auditing",
+   "Tracking Setup",
+   "Competitor Analysis",
+   "Creative Direction",
+   "Funnel Optimization",
+   "Monthly Reporting",
+   "Team Training",
+   "Performance Consultation"
+  ],
+  "tools": [
+   {
+    "n": "Google Analytics 4",
+    "ico": "ga4",
+    "c": "Analytics & Tracking"
+   },
+   {
+    "n": "Google Tag Manager",
+    "ico": "gtm",
+    "c": "Analytics & Tracking"
+   },
+   {
+    "n": "Looker Studio",
+    "ico": "looker",
+    "c": "Analytics & Tracking"
+   },
+   {
+    "n": "Mixpanel",
+    "ico": "mixpanel",
+    "c": "Analytics & Tracking"
+   },
+   {
+    "n": "Microsoft Clarity",
+    "k": "MC",
+    "col": "azure",
+    "c": "Analytics & Tracking"
+   },
+   {
+    "n": "Yandex Metrica",
+    "k": "YM",
+    "col": "flare",
+    "c": "Analytics & Tracking"
+   },
+   {
+    "n": "Hotjar",
+    "ico": "hotjar",
+    "c": "Analytics & Tracking"
+   },
+   {
+    "n": "ChatGPT",
+    "k": "GPT",
+    "col": "signal",
+    "c": "AI & Productivity"
+   },
+   {
+    "n": "Claude",
+    "ico": "claude",
+    "c": "AI & Productivity"
+   },
+   {
+    "n": "Manus",
+    "k": "MA",
+    "col": "gold",
+    "c": "AI & Productivity"
+   },
+   {
+    "n": "MindMap AI",
+    "k": "MM",
+    "col": "azure",
+    "c": "AI & Productivity"
+   },
+   {
+    "n": "Notion",
+    "ico": "notion",
+    "c": "AI & Productivity"
+   },
+   {
+    "n": "Motion",
+    "k": "MO",
+    "col": "flare",
+    "c": "AI & Productivity"
+   },
+   {
+    "n": "Zapier",
+    "ico": "zapier",
+    "c": "Automation & Data"
+   },
+   {
+    "n": "Google Sheets",
+    "ico": "sheets",
+    "c": "Automation & Data"
+   },
+   {
+    "n": "Adobe Illustrator",
+    "k": "Ai",
+    "col": "gold",
+    "c": "Design & Creative"
+   },
+   {
+    "n": "Canva",
+    "k": "Cv",
+    "col": "azure",
+    "c": "Design & Creative"
+   },
+   {
+    "n": "Clipchamp",
+    "k": "Cc",
+    "col": "signal",
+    "c": "Design & Creative"
+   },
+   {
+    "n": "CapCut",
+    "k": "CC",
+    "col": "paper",
+    "c": "Design & Creative"
+   },
+   {
+    "n": "Prezi",
+    "ico": "prezi",
+    "c": "Design & Creative"
+   },
+   {
+    "n": "Pipi Ads",
+    "k": "PA",
+    "col": "flare",
+    "c": "Marketing Intelligence"
+   }
+  ]
+ },
+ "method": {
+  "kicker": "Method",
+  "title": "Five stages, *run in order*, every time.",
+  "lead": "No account gets scaled before the tracking is verified and the creative has earned it. This is the sequence I run on every engagement.",
+  "stages": [
+   {
+    "t": "Forensic research & hook matrix",
+    "p": "Dissecting competitor angles and unit economics to build a 20-hook testing matrix before spending a single dollar."
+   },
+   {
+    "t": "Dynamic creative sandbox",
+    "p": "Isolating winning hooks and visual bodies inside controlled DCT campaigns until the signal is unambiguous."
+   },
+   {
+    "t": "Server CAPI tracking shield",
+    "p": "Reclaiming post-iOS-14 conversion signal with GTM server containers before any budget scales."
+   },
+   {
+    "t": "Automated cost & bid capping",
+    "p": "Deploying cost caps so spend scales aggressively without letting CAC drift past the margin line."
+   },
+   {
+    "t": "Incrementality & profit reporting",
+    "p": "Weekly geo-holdout tests and blended MER reporting, so decisions track real profit rather than platform-reported ROAS."
+   }
+  ]
+ },
+ "proof": {
+  "kicker": "Proof",
+  "title": "Accounts I've *put my name on*.",
+  "logos": [
+   {
+    "src": "assets/img/clients/reflection-point.webp",
+    "name": "Reflection Point",
+    "w": 96,
+    "h": 96,
+    "color": true
+   },
+   {
+    "src": "assets/img/clients/luxury-perfume.webp",
+    "name": "Luxury Perfume",
+    "w": 257,
+    "h": 72,
+    "color": false
+   },
+   {
+    "src": "assets/img/clients/al-sultan.webp",
+    "name": "Al-Sultan Gallery",
+    "w": 257,
+    "h": 72,
+    "color": false
+   },
+   {
+    "src": "assets/img/clients/leen.webp",
+    "name": "Leen",
+    "w": 129,
+    "h": 72,
+    "color": false
+   },
+   {
+    "src": "assets/img/clients/najd.webp",
+    "name": "Najd",
+    "w": 99,
+    "h": 72,
+    "color": false
+   },
+   {
+    "src": "assets/img/clients/dice.webp",
+    "name": "Dice",
+    "w": 72,
+    "h": 72,
+    "color": false
+   },
+   {
+    "src": "assets/img/clients/ks.webp",
+    "name": "KS",
+    "w": 57,
+    "h": 72,
+    "color": false
+   },
+   {
+    "src": "assets/img/clients/beauty-select.webp",
+    "name": "Beauty Select",
+    "w": 96,
+    "h": 96,
+    "color": true
+   }
+  ],
+  "industries": [
+   "Premium Fragrance",
+   "Cosmetics",
+   "Local Services",
+   "Event Ticketing",
+   "Online Courses",
+   "E-Commerce"
+  ],
+  "testimonials": [
+   {
+    "on": true,
+    "quote": "Abdullah is one of the few buyers I know who will argue with a 5× ROAS report because he does not trust the attribution behind it. He fixes the measurement first, then scales. Slower for the first two weeks, considerably faster after that.",
+    "name": "Ziad Ibrahim",
+    "role": "Senior Media Buying Specialist · Team Lead\nTAR Agency",
+    "photo": "assets/img/people/ziad-ibrahim.webp"
+   }
+  ],
+  "stats": [
+   {
+    "v": "154.8×",
+    "l": "Highest campaign ROAS",
+    "c": "signal"
+   },
+   {
+    "v": "7.5 SAR",
+    "l": "Lowest cost per customer",
+    "c": "gold"
+   },
+   {
+    "v": "602+",
+    "l": "Direct calls & conversations",
+    "c": ""
+   },
+   {
+    "v": "4",
+    "l": "Documented case studies",
+    "c": ""
+   }
+  ]
+ },
+ "contact": {
+  "kicker": "Next",
+  "title": "Let's build the *next one*.",
+  "lead": "Currently reviewing select engagements for Saudi e-commerce and service brands ready to put real budget behind high-intent acquisition.",
+  "btn1": "Request a Media Audit",
+  "btn2": "Rather just talk? Call me",
+  "socials": [
+   {
+    "on": true,
+    "ico": "linkedin",
+    "label": "LinkedIn",
+    "url": "https://www.linkedin.com/in/abdullah-qassem-648974320"
+   },
+   {
+    "on": true,
+    "ico": "instagram",
+    "label": "Instagram",
+    "url": "https://www.instagram.com/abdullah_q_a_s_s_e_m"
+   },
+   {
+    "on": true,
+    "ico": "facebook",
+    "label": "Facebook",
+    "url": "https://www.facebook.com/abdullah.qasem.339005"
+   },
+   {
+    "on": true,
+    "ico": "whatsapp",
+    "label": "WhatsApp",
+    "url": "https://wa.me/201098982919"
+   },
+   {
+    "on": true,
+    "ico": "gmail",
+    "label": "Email",
+    "url": "mailto:abdullahqassem521@gmail.com"
+   }
+  ]
+ },
+ "custom": [],
+ "footer": {
+  "logo": "assets/img/brand/logo-footer.webp",
+  "text": "© 2026 Abdullah Qasem · Performance Media Buyer"
+ }
+}

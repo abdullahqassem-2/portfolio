@@ -8,7 +8,7 @@ Building acquisition systems for Saudi e-commerce, service and high-ticket brand
 high-intent search capture, creative testing at volume, and bidding decisions tied
 to profit rather than platform-reported ROAS.
 
-**[View the portfolio →]([https://qasem.media/](https://abdullahqassem-2.github.io/portfolio/))**
+**[View the portfolio →](https://abdullahqassem-2.github.io/portfolio/)**
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Start_a_project-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/201098982919)
 [![Email](https://img.shields.io/badge/Email-abdullahqassem521@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abdullahqassem521@gmail.com)
@@ -144,6 +144,6 @@ structure, creative and tracking setup.
 ---
 
 <div align="center">
-<sub>This repository hosts the portfolio site itself — a single self-contained
-HTML file, no framework, no build step.</sub>
+<sub>Edit the site from <code>admin.html</code>. It writes <code>content.json</code> and
+rebuilds <code>index.html</code> from <code>template.html</code>, so don't edit <code>index.html</code> by hand.</sub>
 </div>
