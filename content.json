@@ -801,6 +801,126 @@
      ]
     }
    ]
+  },
+  {
+   "on": true,
+   "id": "dukhna",
+   "client": "Dukhna",
+   "logo": "assets/img/cases/dukhna-logo.webp",
+   "sector": "E-commerce · Prayer beads",
+   "sectorShort": "E-commerce",
+   "channels": [
+    "tiktok",
+    "snapchat"
+   ],
+   "period": "1 month",
+   "tagline": "From almost no sales to 174 orders in the first full month.",
+   "accent": "gold",
+   "kpis": [
+    {
+     "v": "174",
+     "l": "Orders in one month",
+     "c": "signal"
+    },
+    {
+     "v": "20,114",
+     "l": "SAR store sales",
+     "c": ""
+    },
+    {
+     "v": "4.1×",
+     "l": "Return on ad spend",
+     "c": "gold"
+    },
+    {
+     "v": "6.18×",
+     "l": "Best campaign ROAS",
+     "c": ""
+    }
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "h": "Where we started",
+     "body": "A Saudi store selling prayer beads, with a strong product and barely any sales. The job was to find out what would make people stop, watch and buy, then put budget behind it."
+    },
+    {
+     "t": "list",
+     "h": "What I did",
+     "lead": "Creative came first. Scaling came only after a winner was clear.",
+     "items": [
+      {
+       "b": "Tested the creative",
+       "p": "Ran different video creatives on TikTok to see which one actually sold."
+      },
+      {
+       "b": "Found the winner",
+       "p": "One sales campaign pulled clearly ahead at 6.18× ROAS and about 15 SAR per conversion, as reported by TikTok."
+      },
+      {
+       "b": "Scaled it",
+       "p": "Moved most of the budget behind that campaign, taking daily TikTok spend from about 120 SAR to 240 SAR at its peak."
+      },
+      {
+       "b": "Paused the rest",
+       "p": "Weaker campaigns were switched off so the budget stayed where the sales were."
+      }
+     ]
+    },
+    {
+     "t": "stats",
+     "h": "What it returned",
+     "lead": "December 2026, the first full month of campaigns:",
+     "rows": [
+      {
+       "l": "Store orders",
+       "v": "174",
+       "c": "signal"
+      },
+      {
+       "l": "Store sales",
+       "v": "20,114 SAR",
+       "c": "gold"
+      },
+      {
+       "l": "Monthly sales target",
+       "v": "20,000 SAR"
+      },
+      {
+       "l": "Ad spend, TikTok and Snapchat",
+       "v": "4,901 SAR"
+      },
+      {
+       "l": "Store sales per 1 SAR of ad spend",
+       "v": "4.1 SAR",
+       "c": "signal"
+      }
+     ],
+     "note": "Orders and sales come from the store’s Salla dashboard. Campaign ROAS is as reported by each ad platform."
+    },
+    {
+     "t": "shots",
+     "h": "Evidence from the store and the ad accounts",
+     "caps": [
+      {
+       "c": "Salla — December sales and orders",
+       "src": "assets/img/cases/dukhna-1.webp"
+      },
+      {
+       "c": "Salla dashboard — customer names hidden",
+       "src": "assets/img/cases/dukhna-2.webp"
+      },
+      {
+       "c": "TikTok Ads — campaign results",
+       "src": "assets/img/cases/dukhna-3.webp"
+      },
+      {
+       "c": "Snapchat Ads — campaign results",
+       "src": "assets/img/cases/dukhna-4.webp"
+      }
+     ]
+    }
+   ]
   }
  ],
  "inhouse": {
@@ -1512,7 +1632,7 @@
     "c": ""
    },
    {
-    "v": "4",
+    "v": "5",
     "l": "Documented case studies",
     "c": ""
    }

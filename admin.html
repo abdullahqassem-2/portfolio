@@ -212,7 +212,7 @@ a{color:#8DBBFF}#gate .box{color:var(--ink)}
 
   function siteCase(c) {
     return {
-      id: c.id, client: c.client, sector: c.sector, sectorShort: c.sectorShort, channels: c.channels || [], period: c.period,
+      id: c.id, client: c.client, logo: c.logo, sector: c.sector, sectorShort: c.sectorShort, channels: c.channels || [], period: c.period,
       tagline: c.tagline, accent: col(c.accent) || 'var(--flare)',
       kpis: (c.kpis || []).filter(function (k) { return k.v; }).map(function (k) { return { v: k.v, l: k.l, c: col(k.c) }; }),
       blocks: (c.blocks || []).map(function (b) {
